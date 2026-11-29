@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const TOKEN_KEY = "ttp_crm_token";
+export const TOKEN_KEY = "crm_token";
 
 /* Backend API URL */
 const baseURL =

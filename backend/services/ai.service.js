@@ -69,7 +69,7 @@ const generateText = async (prompt, temperature = 0.7) => {
 };
 
 export const generateLeadSummary = async (lead) => {
-  const prompt = `You are an expert B2B sales analyst for a CRM called TTP CRM.
+  const prompt = `You are an expert B2B sales analyst for a CRM called CRM.
 Analyze the following sales lead and produce a concise assessment.
 
 Lead details:
